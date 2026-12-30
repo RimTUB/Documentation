@@ -1,0 +1,4 @@
+# Keep source files consistent across Windows and Linux CI.
+* text=auto eol=lf
+# Markdown uses trailing spaces for hard line breaks; archived code keeps its original spacing.
+*.md whitespace=-blank-at-eol,-blank-at-eof

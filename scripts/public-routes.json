@@ -1,0 +1,1086 @@
+[
+  {
+    "route": "/",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/buttons",
+    "anchors": [
+      "data-types",
+      "class-buttons",
+      "class-button",
+      "sending-buttons",
+      "handling-button-clicks",
+      "passing-data",
+      "extra-data",
+      "using-callback_data",
+      "modifying-messages-and-buttons",
+      "modifying-message-text",
+      "modifying-buttons",
+      "private-buttons",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/category/data-storages",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/category/examples",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/client",
+    "anchors": [
+      "parameters"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/commands_handlers",
+    "anchors": [
+      "example",
+      "error-handling"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/config",
+    "anchors": [
+      "-how-to-use-parameters",
+      "main-settings",
+      "telegram-api",
+      "logging",
+      "startup-behavior",
+      "time-delays",
+      "checks-and-whitelist",
+      "proxy-support",
+      "device-info-for-client",
+      "pickle-storage",
+      "logs"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/connected_bot",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/errors",
+    "anchors": [
+      "general",
+      "importerror-cannot-import-name-self-from-typing",
+      "sqlite3operationalerror-unable-to-open-database-file",
+      "attributeerror-config-object-has-no-attribute-bot_token",
+      "attributeerror-config-object-has-no-attribute-phones",
+      "filenotfounderror-errno-2-no-such-file-or-directory-storagenyli2wkf6gpkl",
+      "pyrogramerrorsexceptionsbad_request_400botinlinedisabled-telegram-says-400-bot_inline_disabled---the-inline-feature-of-the-bot-is-disabled-caused-by-messagesgetinlinebotresults",
+      "error-subprocess-exited-with-error",
+      "sqlite3operationalerror-database-is-locked",
+      "mavishost",
+      "usrlocalbinpython-cant-open-file-homecontainermainpy--errno-2-no-such-file-or-directory",
+      "usrlocalbinpython-cant-open-file-homecontainerapppy--errno-2-no-such-file-or-directory"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/examples/buttons",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/examples/hello",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/examples/intro",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/filters",
+    "anchors": [
+      "additional-filters",
+      "account_filter",
+      "text_filter",
+      "thread_filter"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/formatting",
+    "anchors": [
+      "why",
+      "quick-summary-of-formatting-functions",
+      "all-functions",
+      "escape",
+      "format_tag",
+      "code",
+      "pre",
+      "blockquote",
+      "bq",
+      "b",
+      "i",
+      "a",
+      "u",
+      "s",
+      "spoiler",
+      "emoji",
+      "remove_emoji_tags"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/get_answer",
+    "anchors": [
+      "example"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/glossary",
+    "anchors": [
+      "ub--userbot",
+      "module--plugin",
+      "user",
+      "db--database",
+      "helplist",
+      "worker"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/helplist",
+    "anchors": [
+      "sections",
+      "section-_",
+      "commands",
+      "features",
+      "multiple-sections"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/intro",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/logging",
+    "anchors": [
+      "levels",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/mod/on_ready",
+    "anchors": [
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/module",
+    "anchors": [
+      "parameters",
+      "db_path",
+      "st",
+      "logger",
+      "cmd",
+      "methods",
+      "get_group",
+      "add_task",
+      "async-prepare_buttons",
+      "async-send_buttons",
+      "decorators",
+      "on_ready",
+      "callback"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/module_structure",
+    "anchors": [
+      "__init__py",
+      "manifestyaml",
+      "manifest-yaml--requirements",
+      "rimtubignore"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/multiclient",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/other_handlers",
+    "anchors": [
+      "where-to-get-the-module-group",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/storages/db",
+    "anchors": [
+      "methods",
+      "set-get-system",
+      "async-set",
+      "async-get",
+      "async-getall",
+      "async-remove--delete",
+      "sql",
+      "async-sql",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/storages/pickle",
+    "anchors": [
+      "saving-data",
+      "loading-data",
+      "deleting-data"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/storages/st",
+    "anchors": [
+      "setting-values",
+      "retrieving-values",
+      "deleting-values"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/technical_information",
+    "anchors": []
+  },
+  {
+    "route": "/docs/2.2.2-1/utils",
+    "anchors": [
+      "get_root",
+      "get_args",
+      "parse_args",
+      "pnum",
+      "fnum",
+      "sec_to_str",
+      "plural",
+      "restart",
+      "async-check_ping",
+      "get_numbers_from_string",
+      "find_function_by_id",
+      "tail",
+      "try_",
+      "get_tree",
+      "find_file",
+      "find_directory",
+      "install_requirements",
+      "read_yaml",
+      "singleton",
+      "save_pickle",
+      "load_pickle",
+      "cleanup_expired_storage_files",
+      "generate_random_identifier"
+    ]
+  },
+  {
+    "route": "/docs/2.2.2-1/working_with_files",
+    "anchors": [
+      "examples-of-working-with-files"
+    ]
+  },
+  {
+    "route": "/docs/buttons",
+    "anchors": [
+      "data-types",
+      "class-buttons",
+      "class-button",
+      "sending-buttons",
+      "handling-button-clicks",
+      "passing-data",
+      "extra-data",
+      "using-callback_data",
+      "modifying-messages-and-buttons",
+      "modifying-message-text",
+      "modifying-buttons",
+      "private-buttons",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/category/data-storages",
+    "anchors": []
+  },
+  {
+    "route": "/docs/category/examples",
+    "anchors": []
+  },
+  {
+    "route": "/docs/client",
+    "anchors": [
+      "parameters"
+    ]
+  },
+  {
+    "route": "/docs/commands_handlers",
+    "anchors": [
+      "example",
+      "error-handling"
+    ]
+  },
+  {
+    "route": "/docs/config",
+    "anchors": [
+      "-how-to-use-parameters",
+      "main-settings",
+      "telegram-api",
+      "logging",
+      "startup-behavior",
+      "time-delays",
+      "checks-and-whitelist",
+      "proxy-support",
+      "device-info-for-client",
+      "pickle-storage",
+      "logs"
+    ]
+  },
+  {
+    "route": "/docs/connected_bot",
+    "anchors": []
+  },
+  {
+    "route": "/docs/errors",
+    "anchors": [
+      "general",
+      "importerror-cannot-import-name-self-from-typing",
+      "sqlite3operationalerror-unable-to-open-database-file",
+      "attributeerror-config-object-has-no-attribute-bot_token",
+      "attributeerror-config-object-has-no-attribute-phones",
+      "filenotfounderror-errno-2-no-such-file-or-directory-storagenyli2wkf6gpkl",
+      "pyrogramerrorsexceptionsbad_request_400botinlinedisabled-telegram-says-400-bot_inline_disabled---the-inline-feature-of-the-bot-is-disabled-caused-by-messagesgetinlinebotresults",
+      "error-subprocess-exited-with-error",
+      "sqlite3operationalerror-database-is-locked",
+      "mavishost",
+      "usrlocalbinpython-cant-open-file-homecontainermainpy--errno-2-no-such-file-or-directory",
+      "usrlocalbinpython-cant-open-file-homecontainerapppy--errno-2-no-such-file-or-directory"
+    ]
+  },
+  {
+    "route": "/docs/examples/buttons",
+    "anchors": []
+  },
+  {
+    "route": "/docs/examples/hello",
+    "anchors": []
+  },
+  {
+    "route": "/docs/examples/intro",
+    "anchors": []
+  },
+  {
+    "route": "/docs/filters",
+    "anchors": [
+      "additional-filters",
+      "account_filter",
+      "text_filter",
+      "thread_filter"
+    ]
+  },
+  {
+    "route": "/docs/formatting",
+    "anchors": [
+      "why",
+      "quick-summary-of-formatting-functions",
+      "all-functions",
+      "escape",
+      "format_tag",
+      "code",
+      "pre",
+      "blockquote",
+      "bq",
+      "b",
+      "i",
+      "a",
+      "u",
+      "s",
+      "spoiler",
+      "emoji",
+      "remove_emoji_tags"
+    ]
+  },
+  {
+    "route": "/docs/get_answer",
+    "anchors": [
+      "example"
+    ]
+  },
+  {
+    "route": "/docs/glossary",
+    "anchors": [
+      "ub--userbot",
+      "module--plugin",
+      "user",
+      "db--database",
+      "helplist",
+      "worker"
+    ]
+  },
+  {
+    "route": "/docs/helplist",
+    "anchors": [
+      "sections",
+      "section-_",
+      "commands",
+      "features",
+      "multiple-sections"
+    ]
+  },
+  {
+    "route": "/docs/intro",
+    "anchors": []
+  },
+  {
+    "route": "/docs/logging",
+    "anchors": [
+      "levels",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/mod/on_ready",
+    "anchors": [
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/module",
+    "anchors": [
+      "parameters",
+      "db_path",
+      "st",
+      "logger",
+      "cmd",
+      "methods",
+      "get_group",
+      "add_task",
+      "async-prepare_buttons",
+      "async-send_buttons",
+      "decorators",
+      "on_ready",
+      "callback"
+    ]
+  },
+  {
+    "route": "/docs/module_structure",
+    "anchors": [
+      "__init__py",
+      "manifestyaml",
+      "manifest-yaml--requirements",
+      "rimtubignore"
+    ]
+  },
+  {
+    "route": "/docs/multiclient",
+    "anchors": []
+  },
+  {
+    "route": "/docs/other_handlers",
+    "anchors": [
+      "where-to-get-the-module-group",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/storages/db",
+    "anchors": [
+      "methods",
+      "set-get-system",
+      "async-set",
+      "async-get",
+      "async-getall",
+      "async-remove--delete",
+      "sql",
+      "async-sql",
+      "examples"
+    ]
+  },
+  {
+    "route": "/docs/storages/pickle",
+    "anchors": [
+      "saving-data",
+      "loading-data",
+      "deleting-data"
+    ]
+  },
+  {
+    "route": "/docs/storages/st",
+    "anchors": [
+      "setting-values",
+      "retrieving-values",
+      "deleting-values"
+    ]
+  },
+  {
+    "route": "/docs/technical_information",
+    "anchors": []
+  },
+  {
+    "route": "/docs/utils",
+    "anchors": [
+      "get_root",
+      "get_args",
+      "parse_args",
+      "pnum",
+      "fnum",
+      "sec_to_str",
+      "plural",
+      "restart",
+      "async-check_ping",
+      "get_numbers_from_string",
+      "find_function_by_id",
+      "tail",
+      "try_",
+      "get_tree",
+      "find_file",
+      "find_directory",
+      "install_requirements",
+      "read_yaml",
+      "singleton",
+      "save_pickle",
+      "load_pickle",
+      "cleanup_expired_storage_files",
+      "generate_random_identifier"
+    ]
+  },
+  {
+    "route": "/docs/working_with_files",
+    "anchors": [
+      "examples-of-working-with-files"
+    ]
+  },
+  {
+    "route": "/ru/",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/buttons",
+    "anchors": [
+      "типы-данных",
+      "class-buttons",
+      "class-button",
+      "отправка-кнопок",
+      "обработка-нажатий-на-кнопки",
+      "передача-данных",
+      "extra-data",
+      "через-callback_data",
+      "изменение-сообщений-и-кнопок",
+      "изменение-текста-сообщения",
+      "изменение-кнопок",
+      "приватные-кнопки",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/category/data-storages",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/category/examples",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/client",
+    "anchors": [
+      "параметры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/commands_handlers",
+    "anchors": [
+      "пример",
+      "отлов-ошибок"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/config",
+    "anchors": [
+      "-как-пользоваться-параметрами",
+      "основные-настройки",
+      "telegram-api",
+      "логирование",
+      "поведение-при-запуске",
+      "временные-задержки",
+      "проверки-и-whitelist",
+      "поддержка-прокси",
+      "инфо-об-устройстве-для-клиента",
+      "pickle-хранилище",
+      "логи"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/connected_bot",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/errors",
+    "anchors": [
+      "общее",
+      "importerror-cannot-import-name-self-from-typing",
+      "sqlite3operationalerror-unable-to-open-database-file",
+      "attributeerror-config-object-has-no-attribute-bot_token",
+      "attributeerror-config-object-has-no-attribute-phones",
+      "filenotfounderror-errno-2-no-such-file-or-directory-storagenyli2wkf6gpkl",
+      "pyrogramerrorsexceptionsbad_request_400botinlinedisabled-telegram-says-400-bot_inline_disabled---the-inline-feature-of-the-bot-is-disabled-caused-by-messagesgetinlinebotresults",
+      "error-subprocess-exited-with-error",
+      "sqlite3operationalerror-database-is-locked",
+      "mavishost",
+      "usrlocalbinpython-cant-open-file-homecontainermainpy--errno-2-no-such-file-or-directory",
+      "usrlocalbinpython-cant-open-file-homecontainerapppy--errno-2-no-such-file-or-directory"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/examples/buttons",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/examples/hello",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/examples/intro",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/filters",
+    "anchors": [
+      "дополнительные-фильтры",
+      "account_filter",
+      "text_filter",
+      "thread_filter"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/formatting",
+    "anchors": [
+      "почему",
+      "быстрый-свод-функций-форматирования",
+      "все-функции",
+      "escape",
+      "format_tag",
+      "code",
+      "pre",
+      "blockquote",
+      "bq",
+      "b",
+      "i",
+      "a",
+      "u",
+      "s",
+      "spoiler",
+      "emoji",
+      "remove_emoji_tags"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/get_answer",
+    "anchors": [
+      "пример"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/glossary",
+    "anchors": [
+      "юб--юзербот--ub--userbot",
+      "модуль--плагин",
+      "user--юзер",
+      "бд--db",
+      "helplist--хелплист",
+      "worker--воркер"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/helplist",
+    "anchors": [
+      "sections",
+      "секция-_",
+      "commands",
+      "features",
+      "несколько-секций"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/intro",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/logging",
+    "anchors": [
+      "уровниы",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/mod/on_ready",
+    "anchors": [
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/module",
+    "anchors": [
+      "параметры",
+      "db_path",
+      "st",
+      "logger",
+      "cmd",
+      "методы",
+      "get_group",
+      "add_task",
+      "async-prepare_buttons",
+      "async-send_buttons",
+      "декораторы",
+      "on_ready",
+      "callback"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/module_structure",
+    "anchors": [
+      "__init__py",
+      "manifestyaml",
+      "manifest-yaml--requirements",
+      "rimtubignore"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/multiclient",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/other_handlers",
+    "anchors": [
+      "где-взять-группу-модуля",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/storages/db",
+    "anchors": [
+      "методы",
+      "система-set-get",
+      "async-set",
+      "async-get",
+      "async-getall",
+      "async-remove--delete",
+      "sql",
+      "async-sql",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/storages/pickle",
+    "anchors": [
+      "сохранение",
+      "получение",
+      "удаление"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/storages/st",
+    "anchors": [
+      "установка-значений",
+      "получение",
+      "удаление"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/technical_information",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/utils",
+    "anchors": [
+      "get_root",
+      "get_args",
+      "parse_args",
+      "pnum",
+      "fnum",
+      "sec_to_str",
+      "plural",
+      "restart",
+      "async-check_ping",
+      "get_numbers_from_string",
+      "find_function_by_id",
+      "tail",
+      "try_",
+      "get_tree",
+      "find_file",
+      "find_directory",
+      "install_requirements",
+      "read_yaml",
+      "singleton",
+      "save_pickle",
+      "load_pickle",
+      "cleanup_expired_storage_files",
+      "generate_random_identifier"
+    ]
+  },
+  {
+    "route": "/ru/docs/2.2.2-1/working_with_files",
+    "anchors": [
+      "примеры-работы-с-файлами"
+    ]
+  },
+  {
+    "route": "/ru/docs/buttons",
+    "anchors": [
+      "типы-данных",
+      "class-buttons",
+      "class-button",
+      "отправка-кнопок",
+      "обработка-нажатий-на-кнопки",
+      "передача-данных",
+      "extra-data",
+      "через-callback_data",
+      "изменение-сообщений-и-кнопок",
+      "изменение-текста-сообщения",
+      "изменение-кнопок",
+      "приватные-кнопки",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/category/data-storages",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/category/examples",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/client",
+    "anchors": [
+      "параметры"
+    ]
+  },
+  {
+    "route": "/ru/docs/commands_handlers",
+    "anchors": [
+      "пример",
+      "отлов-ошибок"
+    ]
+  },
+  {
+    "route": "/ru/docs/config",
+    "anchors": [
+      "-как-пользоваться-параметрами",
+      "основные-настройки",
+      "telegram-api",
+      "логирование",
+      "поведение-при-запуске",
+      "временные-задержки",
+      "проверки-и-whitelist",
+      "поддержка-прокси",
+      "инфо-об-устройстве-для-клиента",
+      "pickle-хранилище",
+      "логи"
+    ]
+  },
+  {
+    "route": "/ru/docs/connected_bot",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/errors",
+    "anchors": [
+      "общее",
+      "importerror-cannot-import-name-self-from-typing",
+      "sqlite3operationalerror-unable-to-open-database-file",
+      "attributeerror-config-object-has-no-attribute-bot_token",
+      "attributeerror-config-object-has-no-attribute-phones",
+      "filenotfounderror-errno-2-no-such-file-or-directory-storagenyli2wkf6gpkl",
+      "pyrogramerrorsexceptionsbad_request_400botinlinedisabled-telegram-says-400-bot_inline_disabled---the-inline-feature-of-the-bot-is-disabled-caused-by-messagesgetinlinebotresults",
+      "error-subprocess-exited-with-error",
+      "sqlite3operationalerror-database-is-locked",
+      "mavishost",
+      "usrlocalbinpython-cant-open-file-homecontainermainpy--errno-2-no-such-file-or-directory",
+      "usrlocalbinpython-cant-open-file-homecontainerapppy--errno-2-no-such-file-or-directory"
+    ]
+  },
+  {
+    "route": "/ru/docs/examples/buttons",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/examples/hello",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/examples/intro",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/filters",
+    "anchors": [
+      "дополнительные-фильтры",
+      "account_filter",
+      "text_filter",
+      "thread_filter"
+    ]
+  },
+  {
+    "route": "/ru/docs/formatting",
+    "anchors": [
+      "почему",
+      "быстрый-свод-функций-форматирования",
+      "все-функции",
+      "escape",
+      "format_tag",
+      "code",
+      "pre",
+      "blockquote",
+      "bq",
+      "b",
+      "i",
+      "a",
+      "u",
+      "s",
+      "spoiler",
+      "emoji",
+      "remove_emoji_tags"
+    ]
+  },
+  {
+    "route": "/ru/docs/get_answer",
+    "anchors": [
+      "пример"
+    ]
+  },
+  {
+    "route": "/ru/docs/glossary",
+    "anchors": [
+      "юб--юзербот--ub--userbot",
+      "модуль--плагин",
+      "user--юзер",
+      "бд--db",
+      "helplist--хелплист",
+      "worker--воркер"
+    ]
+  },
+  {
+    "route": "/ru/docs/helplist",
+    "anchors": [
+      "sections",
+      "секция-_",
+      "commands",
+      "features",
+      "несколько-секций"
+    ]
+  },
+  {
+    "route": "/ru/docs/intro",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/logging",
+    "anchors": [
+      "уровниы",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/mod/on_ready",
+    "anchors": [
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/module",
+    "anchors": [
+      "параметры",
+      "db_path",
+      "st",
+      "logger",
+      "cmd",
+      "методы",
+      "get_group",
+      "add_task",
+      "async-prepare_buttons",
+      "async-send_buttons",
+      "декораторы",
+      "on_ready",
+      "callback"
+    ]
+  },
+  {
+    "route": "/ru/docs/module_structure",
+    "anchors": [
+      "__init__py",
+      "manifestyaml",
+      "manifest-yaml--requirements",
+      "rimtubignore"
+    ]
+  },
+  {
+    "route": "/ru/docs/multiclient",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/other_handlers",
+    "anchors": [
+      "где-взять-группу-модуля",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/storages/db",
+    "anchors": [
+      "методы",
+      "система-set-get",
+      "async-set",
+      "async-get",
+      "async-getall",
+      "async-remove--delete",
+      "sql",
+      "async-sql",
+      "примеры"
+    ]
+  },
+  {
+    "route": "/ru/docs/storages/pickle",
+    "anchors": [
+      "сохранение",
+      "получение",
+      "удаление"
+    ]
+  },
+  {
+    "route": "/ru/docs/storages/st",
+    "anchors": [
+      "установка-значений",
+      "получение",
+      "удаление"
+    ]
+  },
+  {
+    "route": "/ru/docs/technical_information",
+    "anchors": []
+  },
+  {
+    "route": "/ru/docs/utils",
+    "anchors": [
+      "get_root",
+      "get_args",
+      "parse_args",
+      "pnum",
+      "fnum",
+      "sec_to_str",
+      "plural",
+      "restart",
+      "async-check_ping",
+      "get_numbers_from_string",
+      "find_function_by_id",
+      "tail",
+      "try_",
+      "get_tree",
+      "find_file",
+      "find_directory",
+      "install_requirements",
+      "read_yaml",
+      "singleton",
+      "save_pickle",
+      "load_pickle",
+      "cleanup_expired_storage_files",
+      "generate_random_identifier"
+    ]
+  },
+  {
+    "route": "/ru/docs/working_with_files",
+    "anchors": [
+      "примеры-работы-с-файлами"
+    ]
+  }
+]

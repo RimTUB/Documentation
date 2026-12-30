@@ -1,0 +1,34 @@
+{
+  "title": {
+    "message": "RimTUB Docs",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "RimTUB logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "Документация",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Changelog": {
+    "message": "История изменений",
+    "description": "Navbar item with label Changelog"
+  },
+  "item.label.To the site": {
+    "message": "На сайт",
+    "description": "Navbar item with label To the site"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Dev": {
+    "message": "Разработчик",
+    "description": "Navbar item with label Dev"
+  },
+  "item.label.Telegram Channel": {
+    "message": "Telegram-канал",
+    "description": "Navbar item with label Telegram Channel"
+  }
+}

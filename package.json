@@ -1,0 +1,26 @@
+{
+  "name": "rimtub-documentation",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start",
+    "start:ru": "docusaurus start --locale ru",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear",
+    "docs:version": "docusaurus docs:version",
+    "write-translations": "docusaurus write-translations"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^3.9.2",
+    "@docusaurus/preset-classic": "^3.9.2",
+    "@easyops-cn/docusaurus-search-local": "^0.52.0",
+    "clsx": "^2.1.1",
+    "prism-react-renderer": "^2.4.1"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

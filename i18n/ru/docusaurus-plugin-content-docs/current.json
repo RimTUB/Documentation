@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "2.4",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Data Storages": {
+    "message": "Хранилища данных",
+    "description": "The label for category 'Data Storages' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Examples": {
+    "message": "Примеры",
+    "description": "The label for category 'Examples' in sidebar 'tutorialSidebar'"
+  }
+}
