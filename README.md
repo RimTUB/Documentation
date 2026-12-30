@@ -1,37 +1,37 @@
 # RimTUB Docs
 
-Это репозиторий исходного кода [документации RimTUB](https://docs.rimtub.app). Сайт построен на Docusaurus. Исходный код самого RimTUB находится в [RimTUB/RimTUB](https://github.com/RimTUB/RimTUB).
+This repository contains the source code for the [RimTUB documentation](https://docs.rimtub.app), built with Docusaurus. The RimTUB application source code is in [RimTUB/RimTUB](https://github.com/RimTUB/RimTUB).
 
-## Где найти исходные файлы
+## Where to find the source files
 
-| Что нужно изменить | Где искать |
+| What you want to edit | Location |
 | --- | --- |
-| Актуальные страницы на английском | [`docs/`](./docs/) |
-| Переводы актуальных страниц на русский | [`i18n/ru/docusaurus-plugin-content-docs/current/`](./i18n/ru/docusaurus-plugin-content-docs/current/) |
-| Страницы предыдущих версий | [`versioned_docs/`](./versioned_docs/) и [`i18n/ru/docusaurus-plugin-content-docs/`](./i18n/ru/docusaurus-plugin-content-docs/) |
-| История изменений | [`changelog/`](./changelog/) и [`i18n/ru/docusaurus-plugin-content-docs-changelog/current/`](./i18n/ru/docusaurus-plugin-content-docs-changelog/current/) |
-| Навигация и настройки сайта | [`sidebars.js`](./sidebars.js), [`docusaurus.config.js`](./docusaurus.config.js) |
-| Главная страница и стили | [`src/pages/`](./src/pages/), [`src/css/`](./src/css/) |
-| Изображения и домен | [`static/`](./static/) |
+| Current English documentation | [`docs/`](./docs/) |
+| Current Russian translations | [`i18n/ru/docusaurus-plugin-content-docs/current/`](./i18n/ru/docusaurus-plugin-content-docs/current/) |
+| Documentation for previous versions | [`versioned_docs/`](./versioned_docs/) and [`i18n/ru/docusaurus-plugin-content-docs/`](./i18n/ru/docusaurus-plugin-content-docs/) |
+| Changelog | [`changelog/`](./changelog/) and [`i18n/ru/docusaurus-plugin-content-docs-changelog/current/`](./i18n/ru/docusaurus-plugin-content-docs-changelog/current/) |
+| Navigation and site configuration | [`sidebars.js`](./sidebars.js) and [`docusaurus.config.js`](./docusaurus.config.js) |
+| Home page and styles | [`src/pages/`](./src/pages/) and [`src/css/`](./src/css/) |
+| Images and custom domain | [`static/`](./static/) |
 
-При исправлении страницы обновляйте обе языковые версии. Для новой страницы задайте постоянный `id` и `slug`, добавьте её в `sidebars.js` и создайте русский перевод по тому же относительному пути. Не меняйте адреса и якоря существующих страниц без необходимости: на них могут вести внешние ссылки. Архивные версии редактируйте только если исправление относится именно к ним.
+When editing a page, update both language versions. For a new page, set a stable `id` and `slug`, add it to `sidebars.js`, and create the Russian translation at the same relative path. Avoid changing existing URLs or heading anchors: other sites may link to them. Edit a previous version only when the correction applies to that version.
 
-## Ошибки и предложения
+## Report an issue or suggest an improvement
 
-Нашли ошибку в документации или хотите предложить улучшение? [Создайте issue](https://github.com/RimTUB/Documentation/issues) или [откройте pull request](https://github.com/RimTUB/Documentation/pulls). В описании укажите страницу и, если возможно, предложите исправленный текст. Для изменений документации приложите переводы на оба языка.
+Found a mistake or have an idea for improving the documentation? [Open an issue](https://github.com/RimTUB/Documentation/issues) or [submit a pull request](https://github.com/RimTUB/Documentation/pulls). Include a link to the affected page and, if possible, suggested wording. Documentation changes should include both English and Russian text.
 
-## Локальный запуск
+## Run locally
 
-Установите Node.js 22 или новее. В корне репозитория выполните:
+Install Node.js 22 or newer, then run these commands from the repository root:
 
 ```bash
 npm ci
 npm run start
 ```
 
-Откройте адрес, который покажет Docusaurus. Для просмотра русской версии отдельно запустите `npm run start:ru` вместо `npm run start`.
+Open the address printed by Docusaurus. To run the Russian version instead, use `npm run start:ru`.
 
-Перед pull request проверьте production-сборку обоих языков и существующие адреса:
+Before opening a pull request, build both languages and check existing routes and code examples:
 
 ```bash
 npm run build
@@ -39,16 +39,16 @@ node scripts/verify.mjs
 node scripts/verify-new-examples.mjs
 ```
 
-`npm run build` также проверяет внутренние ссылки и якоря. Для локального просмотра собранного сайта выполните `npm run serve`.
+The build also checks internal links and heading anchors. Use `npm run serve` to preview the production build locally.
 
-## Версии, переводы и Changelog
+## Versions, translations, and changelog
 
-Актуальные страницы находятся в `docs/`, их русский перевод — в `i18n/ru/docusaurus-plugin-content-docs/current/`. Каталоги `versioned_docs/` и соответствующие каталоги `i18n/ru/` содержат отдельные версии документации. Чтобы зафиксировать текущую документацию перед работой над следующим релизом, выполните `npm run docs:version -- НОМЕР`, затем скопируйте текущие русские переводы в каталог новой версии и проверьте сборку. Docusaurus не копирует переводы этой командой автоматически.
+The current English pages are in `docs/`, with Russian translations in `i18n/ru/docusaurus-plugin-content-docs/current/`. Previous versions live in `versioned_docs/` and the matching `i18n/ru/` directories. Before updating the current documentation for a new release, snapshot it with `npm run docs:version -- VERSION`, copy the current Russian translations into the matching version directory, and run the build. Docusaurus does not copy translations automatically.
 
-Запись о выпуске добавляйте отдельным Markdown-файлом в `changelog/` и переводите в `i18n/ru/docusaurus-plugin-content-docs-changelog/current/`. Указывайте только подтверждённые версии, даты и изменения.
+Add each release to `changelog/` as a separate Markdown file and add its Russian translation to `i18n/ru/docusaurus-plugin-content-docs-changelog/current/`. Include only confirmed versions, dates, and changes.
 
-Поиск работает локально: индекс для каждого языка создаётся при сборке, внешний API не нужен.
+Search indexes are generated locally for each language during the build. No external API is required.
 
-## Публикация
+## Deployment
 
-[GitHub Actions workflow](./.github/workflows/deploy.yml) при push в `main` или ручном запуске устанавливает зависимости через `npm ci`, собирает оба языка, проверяет маршруты и загружает результат в GitHub Pages. Домен `docs.rimtub.app` задаётся в [`static/CNAME`](./static/CNAME). Перед первым запуском убедитесь, что в настройках репозитория GitHub Pages источником публикации выбран **GitHub Actions**. DNS менять не требуется.
+The [GitHub Actions workflow](./.github/workflows/deploy.yml) runs on pushes to `main` or by manual dispatch. It installs dependencies with `npm ci`, builds both languages, checks routes, and deploys the result to GitHub Pages. The custom domain `docs.rimtub.app` is set in [`static/CNAME`](./static/CNAME). Before the first run, select **GitHub Actions** as the GitHub Pages source in the repository settings. No DNS changes are required.
